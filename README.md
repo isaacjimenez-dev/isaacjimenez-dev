@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hola, soy Isaac Jimenez 👋
 
-<!--
-**isaacjimenez-dev/isaacjimenez-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full Stack Developer | Python & Odoo** · Guayaquil, Ecuador
 
-Here are some ideas to get you started:
+Ayudo a las empresas a organizar sus procesos y tener presencia en internet.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Servicios
+- Implementación de Odoo Community ERP
+- Desarrollo de sitios web
+- Soluciones web para empresas
+
+## 🛠️ Tecnologías
+- Python
+- Odoo
+
+## 📂 Proyectos
+- [odoo18](https://github.com/isaacjimenez-dev/odoo18)
+
+## 📫 Contacto
+- Web: [isaacji.net](https://www.isaacji.net)
+- X: [@ijteech](https://x.com/ijteech)
+
+¿Necesitas un ERP o un sitio web para tu negocio? Conversemos.
