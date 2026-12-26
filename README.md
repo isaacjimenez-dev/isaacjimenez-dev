@@ -1,17 +1,24 @@
 # Hola, soy Isaac Jimenez 👋
 
-**Full Stack Developer | Python & Odoo** · Guayaquil, Ecuador
+**Full Stack Developer | Python & Odoo | IA y Automatización** · Guayaquil, Ecuador
 
-Ayudo a las empresas a organizar sus procesos y tener presencia en internet.
+Ayudo a empresas y emprendedores a crecer con tecnología.
 
 ## 🚀 Servicios
-- Implementación de Odoo Community ERP
-- Desarrollo de sitios web
-- Soluciones web para empresas
+- **ERP:** implementación de Odoo Community
+- **Web:** sitios y soluciones web para negocios
+- **Inteligencia artificial:** integración de IA en procesos de negocio
+- **Automatización:** bots para CRM, atención y seguimiento de clientes
+- **Emprendedores:** implementación de herramientas digitales
+- **Formación:** clases y capacitación en tecnología
 
 ## 🛠️ Tecnologías
-- Python
-- Odoo
+- **Backend:** Python, Odoo
+- **Frontend:** HTML, CSS, JavaScript, Bootstrap
+- **Bases de datos:** PostgreSQL
+- **Vistas y reportes:** XML, QWeb
+- **IA y automatización:** chatbots, integración con CRM
+- **Herramientas:** Git, GitHub, Linux, Docker
 
 ## 📂 Proyectos
 - [odoo18](https://github.com/isaacjimenez-dev/odoo18)
@@ -20,4 +27,4 @@ Ayudo a las empresas a organizar sus procesos y tener presencia en internet.
 - Web: [isaacji.net](https://www.isaacji.net)
 - X: [@ijteech](https://x.com/ijteech)
 
-¿Necesitas un ERP o un sitio web para tu negocio? Conversemos.
+💡 ¿Quieres automatizar tu negocio? Conversemos.
